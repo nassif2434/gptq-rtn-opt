@@ -1,0 +1,46 @@
+model,eval_set,setting,method,bits,ppl,ppl_fp32loss,eval_windows,change_vs_fp16_pct,paper,paper_table,diff_vs_paper_pct,paper_value_rounded,recovered_share_of_rtn_damage_pct
+OPT-125M,c4,FP16,fp16,16,24.605,24.605,256,0.0,,,,,
+OPT-125M,c4,RTN 4-bit,rtn,4,31.619,31.62,256,28.5,,,,,
+OPT-125M,c4,GPTQ 4-bit,gptq,4,27.137,27.136,256,10.29,,,,,63.9
+OPT-125M,c4,RTN 3-bit,rtn,3,731.519,731.515,256,2872.99,,,,,
+OPT-125M,c4,GPTQ 3-bit,gptq,3,38.832,38.831,256,57.82,,,,,98.0
+OPT-125M,wikitext2,FP16,fp16,16,27.654,27.656,140,0.0,27.65,Table 3,0.01,False,
+OPT-125M,wikitext2,RTN 4-bit,rtn,4,37.279,37.283,140,34.81,37.28,Table 3,-0.0,False,
+OPT-125M,wikitext2,GPTQ 4-bit,gptq,4,31.335,31.333,140,13.31,31.12,Table 3,0.69,False,61.8
+OPT-125M,wikitext2,RTN 3-bit,rtn,3,1276.953,1277.07,140,4517.68,1300.0,Table 3,-1.77,True,
+OPT-125M,wikitext2,GPTQ 3-bit,gptq,3,52.68,52.686,140,90.5,53.85,Table 3,-2.17,False,98.0
+OPT-125M,code,FP16,fp16,16,5.265,5.266,128,0.0,,,,,
+OPT-125M,code,RTN 4-bit,rtn,4,6.869,6.869,128,30.46,,,,,
+OPT-125M,code,GPTQ 4-bit,gptq,4,6.005,6.005,128,14.05,,,,,53.9
+OPT-125M,code,RTN 3-bit,rtn,3,92.376,92.387,128,1654.41,,,,,
+OPT-125M,code,GPTQ 3-bit,gptq,3,11.07,11.069,128,110.24,,,,,93.3
+OPT-125M,pubmed,FP16,fp16,16,22.187,22.186,128,0.0,,,,,
+OPT-125M,pubmed,RTN 4-bit,rtn,4,29.664,29.664,128,33.7,,,,,
+OPT-125M,pubmed,GPTQ 4-bit,gptq,4,24.838,24.837,128,11.95,,,,,64.5
+OPT-125M,pubmed,RTN 3-bit,rtn,3,1208.65,1208.575,128,5347.67,,,,,
+OPT-125M,pubmed,GPTQ 3-bit,gptq,3,38.573,38.573,128,73.86,,,,,98.6
+OPT-125M,c4new,FP16,fp16,16,26.563,26.564,256,0.0,26.56,Table 11,0.01,False,
+OPT-125M,c4new,RTN 4-bit,rtn,4,33.885,33.885,256,27.56,33.91,Table 11,-0.07,False,
+OPT-125M,c4new,GPTQ 4-bit,gptq,4,29.223,29.219,256,10.01,29.22,Table 11,0.01,False,63.7
+OPT-125M,c4new,RTN 3-bit,rtn,3,834.453,834.411,256,3041.35,834.0,Table 11,0.05,True,
+OPT-125M,c4new,GPTQ 3-bit,gptq,3,42.253,42.249,256,59.06,42.41,Table 11,-0.37,False,98.1
+OPT-1.3B,c4,FP16,fp16,16,14.721,14.721,256,0.0,,,,,
+OPT-1.3B,c4,RTN 4-bit,rtn,4,24.679,24.679,256,67.65,,,,,
+OPT-1.3B,c4,GPTQ 4-bit,gptq,4,15.569,15.568,256,5.77,,,,,91.5
+OPT-1.3B,c4,RTN 3-bit,rtn,3,6337.901,6338.112,256,42954.59,,,,,
+OPT-1.3B,c4,GPTQ 3-bit,gptq,3,19.706,19.709,256,33.87,,,,,99.9
+OPT-1.3B,wikitext2,FP16,fp16,16,14.625,14.624,140,0.0,14.63,Table 3,-0.03,False,
+OPT-1.3B,wikitext2,RTN 4-bit,rtn,4,48.191,48.191,140,229.5,48.17,Table 3,0.04,False,
+OPT-1.3B,wikitext2,GPTQ 4-bit,gptq,4,15.713,15.713,140,7.43,15.47,Table 3,1.57,False,96.8
+OPT-1.3B,wikitext2,RTN 3-bit,rtn,3,13345.567,13342.841,140,91148.89,13000.0,Table 3,2.66,True,
+OPT-1.3B,wikitext2,GPTQ 3-bit,gptq,3,21.784,21.784,140,48.95,20.97,Table 3,3.88,False,99.9
+OPT-1.3B,code,FP16,fp16,16,3.334,3.334,128,0.0,,,,,
+OPT-1.3B,code,RTN 4-bit,rtn,4,5.591,5.591,128,67.72,,,,,
+OPT-1.3B,code,GPTQ 4-bit,gptq,4,3.578,3.578,128,7.33,,,,,89.2
+OPT-1.3B,code,RTN 3-bit,rtn,3,1344.608,1344.827,128,40233.19,,,,,
+OPT-1.3B,code,GPTQ 3-bit,gptq,3,5.001,5.001,128,50.0,,,,,99.9
+OPT-1.3B,pubmed,FP16,fp16,16,11.783,11.783,128,0.0,,,,,
+OPT-1.3B,pubmed,RTN 4-bit,rtn,4,20.669,20.669,128,75.41,,,,,
+OPT-1.3B,pubmed,GPTQ 4-bit,gptq,4,12.607,12.607,128,6.99,,,,,90.7
+OPT-1.3B,pubmed,RTN 3-bit,rtn,3,10468.904,10469.437,128,88746.02,,,,,
+OPT-1.3B,pubmed,GPTQ 3-bit,gptq,3,16.715,16.716,128,41.86,,,,,100.0

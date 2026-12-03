@@ -1,0 +1,11 @@
+test,result,passed,device
+"unit test: GPTQ vs authors (single layers, incl. act-order)",26/26 bit-identical,True,cuda
+unit test: RTN vs authors,6/6 bit-identical,True,cuda
+unit test: invariants,,True,cuda
+"end-to-end vs authors' opt_sequential, fixed order, OPT-125M 4-bit",72/72 weight matrices bit-identical,True,cuda
+"end-to-end vs authors' opt_sequential, fixed order, OPT-125M 3-bit",72/72 weight matrices bit-identical,True,cuda
+"end-to-end vs authors' opt_sequential, act-order, OPT-125M 4-bit",72/72 weight matrices bit-identical,True,cuda
+"end-to-end vs authors' opt_sequential, act-order, OPT-125M 3-bit",72/72 weight matrices bit-identical,True,cuda
+"same configuration re-run, transformers 5.22.1 vs 5.23.0 (code 51604d99398d vs 15760e5005f8)","4/4 perplexities identical, max rel. diff 0.0e+00",True,Tesla T4
+"calibration/evaluation document overlap, code","0 shared documents, 0 removed from evaluation",True,
+"calibration/evaluation document overlap, pubmed","38 shared documents, 38 removed from evaluation",True,

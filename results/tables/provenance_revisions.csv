@@ -1,0 +1,9 @@
+kind,name,repo,revision
+model,OPT-125M,facebook/opt-125m,27dcfa74d334bc871f3234de431e71c6eeba5dd6
+model,OPT-1.3B,facebook/opt-1.3b,3f5c25d0bc631cb57ac65913f76e22c2dfb61d62
+dataset,wikitext2,Salesforce/wikitext,b08601e04326c79dfdd32d625aee71d232d685c3
+dataset,c4,allenai/c4,1588ec454efa1a09f29cd18ddd04fe05fc8653a2
+dataset,code,codeparrot/codeparrot-clean-valid,4db92d2ec0c1b4c41eeb439cfae16854511d9dcd
+dataset,pubmed,parameterlab/scaling_mia_the_pile_00_PubMed_Abstracts,5fbd92c4b1e4b2f4397c9cffcd488dce77d427eb
+code,authors' GPTQ reference,IST-DASLab/gptq,2d65066eeb06a5c9ff5184d8cebdf33662c67faf
+note,pinned_at,,2026-11-28T09:45:02

@@ -1,0 +1,5 @@
+model,bits,calib_source,calib_n,calib_collect_s_mean,calib_collect_s_std,quant_solve_s_mean,quant_solve_s_std,propagate_s_mean,propagate_s_std,prep_compute_s_mean,prep_compute_s_std,peak_mem_prep_GB_mean,peak_mem_prep_GB_std
+OPT-125M,3,c4,8.0,2.067,0.055,28.577,0.381,0.81,0.0,31.453,0.367,0.817,0.0
+OPT-125M,3,c4,32.0,8.12,0.01,28.383,0.589,3.227,0.015,39.73,0.598,0.968,0.0
+OPT-125M,3,c4,128.0,32.417,0.534,28.827,0.517,12.783,0.098,74.027,0.696,1.584,0.02
+OPT-125M,3,c4,512.0,130.38,0.184,32.013,5.265,51.213,0.059,213.607,5.506,3.987,0.0

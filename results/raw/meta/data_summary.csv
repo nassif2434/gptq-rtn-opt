@@ -1,0 +1,5 @@
+source,calib_pool,calib_part,calib_docs,eval_part,eval_tokens,eval_windows,minutes,status
+wikitext2,512 x 2048,train,36718,test,287645,140,0.1,ok
+c4,512 x 2048,train (c4-train.00000-of-01024.json.gz),356317,validation (c4-validation.00000-of-00008.json.gz),524288,256,0.0,ok
+code,512 x 2048,"train rows, first half",30686,"train rows, second half",262144,128,0.5,ok
+pubmed,512 x 2048,validation (validation-00000-of-00001.parquet),29871,test (test-00000-of-00001.parquet),262144,128,0.3,ok

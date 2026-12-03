@@ -1,0 +1,8 @@
+GPTQ vs. round-to-nearest quantization on OPT-125M and OPT-1.3B
+Copyright 2026 Nassif Riachi
+
+This project reimplements the GPTQ algorithm of Frantar, Ashkboos, Hoefler and Alistarh,
+"GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers" (ICLR 2023),
+following the reference implementation at https://github.com/IST-DASLab/gptq
+(commit 2d65066eeb06a5c9ff5184d8cebdf33662c67faf), which is licensed under the Apache License 2.0.
+The reference code is downloaded at run time for verification only and is not redistributed here.

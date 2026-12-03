@@ -1,0 +1,354 @@
+{
+ "time": "2026-11-28T10:24:45",
+ "device": "cuda",
+ "reference_commit": "2d65066eeb06a5c9ff5184d8cebdf33662c67faf",
+ "criterion": "bit-identical",
+ "gptq_pass": true,
+ "gptq_bit_identical": 26,
+ "rtn_pass": true,
+ "rtn_bit_identical": 6,
+ "invariants_pass": true,
+ "gptq_cases": [
+  {
+   "shape": "768x768",
+   "bits": 4,
+   "group": -1,
+   "order": "fixed",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 4,
+   "group": -1,
+   "order": "act",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 3,
+   "group": -1,
+   "order": "fixed",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 3,
+   "group": -1,
+   "order": "act",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "3072x768",
+   "bits": 4,
+   "group": -1,
+   "order": "fixed",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "3072x768",
+   "bits": 4,
+   "group": -1,
+   "order": "act",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "3072x768",
+   "bits": 3,
+   "group": -1,
+   "order": "fixed",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "3072x768",
+   "bits": 3,
+   "group": -1,
+   "order": "act",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x3072",
+   "bits": 4,
+   "group": -1,
+   "order": "fixed",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x3072",
+   "bits": 4,
+   "group": -1,
+   "order": "act",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x3072",
+   "bits": 3,
+   "group": -1,
+   "order": "fixed",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x3072",
+   "bits": 3,
+   "group": -1,
+   "order": "act",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "50x300",
+   "bits": 4,
+   "group": -1,
+   "order": "fixed",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "50x300",
+   "bits": 4,
+   "group": -1,
+   "order": "act",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "50x300",
+   "bits": 3,
+   "group": -1,
+   "order": "fixed",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "50x300",
+   "bits": 3,
+   "group": -1,
+   "order": "act",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 4,
+   "group": 128,
+   "order": "fixed",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 3,
+   "group": 128,
+   "order": "fixed",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 4,
+   "group": 128,
+   "order": "fixed",
+   "static": true,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 3,
+   "group": 128,
+   "order": "fixed",
+   "static": true,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "64x300",
+   "bits": 3,
+   "group": -1,
+   "order": "fixed",
+   "static": false,
+   "dead": 7,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 4,
+   "group": 128,
+   "order": "act",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 3,
+   "group": 128,
+   "order": "act",
+   "static": false,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 4,
+   "group": 128,
+   "order": "act",
+   "static": true,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 3,
+   "group": 128,
+   "order": "act",
+   "static": true,
+   "dead": 0,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  },
+  {
+   "shape": "64x300",
+   "bits": 3,
+   "group": -1,
+   "order": "act",
+   "static": false,
+   "dead": 7,
+   "H_maxdiff": 0.0,
+   "Q_maxdiff": 0.0,
+   "Q_mismatch_frac": 0.0
+  }
+ ],
+ "rtn_cases": [
+  {
+   "shape": "768x768",
+   "bits": 4,
+   "maxdiff": 0.0
+  },
+  {
+   "shape": "768x768",
+   "bits": 3,
+   "maxdiff": 0.0
+  },
+  {
+   "shape": "3072x768",
+   "bits": 4,
+   "maxdiff": 0.0
+  },
+  {
+   "shape": "3072x768",
+   "bits": 3,
+   "maxdiff": 0.0
+  },
+  {
+   "shape": "768x3072",
+   "bits": 4,
+   "maxdiff": 0.0
+  },
+  {
+   "shape": "768x3072",
+   "bits": 3,
+   "maxdiff": 0.0
+  }
+ ],
+ "invariants": {
+  "identity permutation gives the fixed-order result": true,
+  "random order is reproducible with the same seed": true,
+  "different seeds give different results": true,
+  "fixed-order weights lie on the row grid": true,
+  "random-order weights lie on the same row grid": true
+ },
+ "env": {
+  "time": "2026-11-28T10:23:43",
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "cuda_build": "13.0",
+  "transformers": "5.22.1",
+  "datasets": "4.8.5",
+  "huggingface_hub": "1.33.0",
+  "deterministic": true,
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "gpu": "Tesla T4",
+  "gpu_mem_GB": 15.6,
+  "compute": "7.5",
+  "driver": "580.82.07"
+ }
+}

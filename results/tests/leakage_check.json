@@ -1,0 +1,14 @@
+{
+ "code": {
+  "raw_shared_documents": 0,
+  "removed_from_evaluation": 0,
+  "calib_documents": 30686,
+  "eval_documents": 30687
+ },
+ "pubmed": {
+  "raw_shared_documents": 38,
+  "removed_from_evaluation": 38,
+  "calib_documents": 29854,
+  "eval_documents": 29880
+ }
+}

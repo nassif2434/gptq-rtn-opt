@@ -1,0 +1,11 @@
+run_id,model,setting,gpu,calib_load_s,stats_collection_s,gptq_solves_s,propagation_s,preparation_s,recorded_prep_total_s,peak_mem_preparation_GB,peak_mem_evaluation_GB,eval_s,eval_windows,eval_s_per_window
+OPT-125M|fp16,OPT-125M,FP16,Tesla T4,,0.0,0.0,0.0,0.0,0.0,0.257,1.323,75.7,652,0.116
+OPT-125M|rtn|w4|g-1,OPT-125M,RTN 4-bit,Tesla T4,,0.0,0.17,0.0,0.17,0.17,0.367,1.362,76.0,652,0.117
+OPT-125M|gptq|w4|g-1|cal=c4:128:s0|ord=fixed,OPT-125M,GPTQ 4-bit,Tesla T4,,31.64,29.36,12.68,73.68,73.71,1.607,1.368,78.6,652,0.121
+OPT-125M|rtn|w3|g-1,OPT-125M,RTN 3-bit,Tesla T4,,0.0,0.04,0.0,0.04,0.04,0.367,1.362,77.0,652,0.118
+OPT-125M|gptq|w3|g-1|cal=c4:128:s0|ord=fixed,OPT-125M,GPTQ 3-bit,Tesla T4,,31.8,28.98,12.67,73.45,73.49,1.607,1.368,78.4,652,0.12
+OPT-1.3B|fp16,OPT-1.3B,FP16,Tesla T4,,0.0,0.0,0.0,0.0,0.0,2.665,3.806,429.6,652,0.659
+OPT-1.3B|rtn|w4|g-1,OPT-1.3B,RTN 4-bit,Tesla T4,,0.0,0.41,0.0,0.41,0.41,3.185,4.058,425.4,652,0.652
+OPT-1.3B|gptq|w4|g-1|cal=c4:128:s0|ord=fixed,OPT-1.3B,GPTQ 4-bit,Tesla T4,,329.76,159.91,79.56,569.23,569.35,6.532,4.066,425.4,652,0.652
+OPT-1.3B|rtn|w3|g-1,OPT-1.3B,RTN 3-bit,Tesla T4,,0.0,0.41,0.0,0.41,0.41,3.185,4.058,421.9,652,0.647
+OPT-1.3B|gptq|w3|g-1|cal=c4:128:s0|ord=fixed,OPT-1.3B,GPTQ 3-bit,Tesla T4,,330.12,160.2,79.21,569.53,569.66,6.532,4.066,423.9,652,0.65

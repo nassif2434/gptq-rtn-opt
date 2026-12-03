@@ -1,0 +1,11 @@
+model,setting,bits_per_quantized_weight,bits_per_param_whole_model,est_size_MB,fp16_size_MB,smaller_than_fp16_x,note
+OPT-125M,FP16,16.0,16.0,250.5,250.5,1.0,"estimate: b-bit weights + FP16 scale and b-bit zero per row + unquantized parameters at 16 bits; not packed, not measured"
+OPT-125M,RTN 4-bit,4.0195,7.8751,123.3,250.5,2.03,"estimate: b-bit weights + FP16 scale and b-bit zero per row + unquantized parameters at 16 bits; not packed, not measured"
+OPT-125M,GPTQ 4-bit,4.0195,7.8751,123.3,250.5,2.03,"estimate: b-bit weights + FP16 scale and b-bit zero per row + unquantized parameters at 16 bits; not packed, not measured"
+OPT-125M,RTN 3-bit,3.0186,7.1963,112.7,250.5,2.22,"estimate: b-bit weights + FP16 scale and b-bit zero per row + unquantized parameters at 16 bits; not packed, not measured"
+OPT-125M,GPTQ 3-bit,3.0186,7.1963,112.7,250.5,2.22,"estimate: b-bit weights + FP16 scale and b-bit zero per row + unquantized parameters at 16 bits; not packed, not measured"
+OPT-1.3B,FP16,16.0,16.0,2631.5,2631.5,1.0,"estimate: b-bit weights + FP16 scale and b-bit zero per row + unquantized parameters at 16 bits; not packed, not measured"
+OPT-1.3B,RTN 4-bit,4.0073,4.9899,820.7,2631.5,3.21,"estimate: b-bit weights + FP16 scale and b-bit zero per row + unquantized parameters at 16 bits; not packed, not measured"
+OPT-1.3B,GPTQ 4-bit,4.0073,4.9899,820.7,2631.5,3.21,"estimate: b-bit weights + FP16 scale and b-bit zero per row + unquantized parameters at 16 bits; not packed, not measured"
+OPT-1.3B,RTN 3-bit,3.007,4.0715,669.6,2631.5,3.93,"estimate: b-bit weights + FP16 scale and b-bit zero per row + unquantized parameters at 16 bits; not packed, not measured"
+OPT-1.3B,GPTQ 3-bit,3.007,4.0715,669.6,2631.5,3.93,"estimate: b-bit weights + FP16 scale and b-bit zero per row + unquantized parameters at 16 bits; not packed, not measured"

@@ -1,0 +1,9 @@
+# Google Colab provides all of these. Exact versions used for each run are recorded in
+# results/provenance_environments.csv.
+torch
+transformers>=5.0
+datasets
+huggingface_hub
+numpy
+pandas
+matplotlib

@@ -1,0 +1,3 @@
+model,bits,layers,bit_identical,max_abs_diff,authors_s,mine_s
+OPT-125M,4,72,72,0.0,79.6,70.7
+OPT-125M,3,72,72,0.0,80.7,72.5

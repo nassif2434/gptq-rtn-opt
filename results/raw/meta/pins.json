@@ -1,0 +1,14 @@
+{
+  "models": {
+    "OPT-125M": "27dcfa74d334bc871f3234de431e71c6eeba5dd6",
+    "OPT-1.3B": "3f5c25d0bc631cb57ac65913f76e22c2dfb61d62"
+  },
+  "datasets": {
+    "wikitext2": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "c4": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+    "code": "4db92d2ec0c1b4c41eeb439cfae16854511d9dcd",
+    "pubmed": "5fbd92c4b1e4b2f4397c9cffcd488dce77d427eb"
+  },
+  "reference_commit": "2d65066eeb06a5c9ff5184d8cebdf33662c67faf",
+  "pinned_at": "2026-11-28T09:45:02"
+}
